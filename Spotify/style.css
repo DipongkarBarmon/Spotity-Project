@@ -1,0 +1,144 @@
+
+.container{
+    padding:10px;
+    gap:10px;
+}
+.left-side{
+    
+    width: 25%;
+    height:97vh;
+}
+.home-section{
+    background-color:#121212;
+    height:16vh; 
+    line-height:30px;
+    padding: 10px;
+}
+.home{
+    margin-left: 10px;
+    row-gap: 5px;
+    justify-content:flex-start;
+    align-items: center;
+    gap:10px;
+    font-weight: bold;
+    
+}
+.home p{
+    margin-top: 2px;
+    color: #aeaeae;
+}
+.search{
+    margin-left:5px;
+    margin-top: 8px;
+    gap: 5px;
+    color: #aeaeae;
+}
+.library{
+    background-color:#121212;
+    height:77vh;
+    margin-top: 10px;
+    flex-direction: column;
+    position: relative;
+     
+}
+.full-playlist{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+     height: 30px;
+     flex-direction: row;
+     color: #aeaeae;
+     padding: 10px;
+     flex-direction: row;
+     
+}
+.playlist-img{
+    width:24px;
+    height:24px;
+}
+.playlist{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding:10px;
+}
+.playlist h2{
+   font-size: 20px;
+}
+.add{
+    display: flex;
+    
+    justify-content:flex-end;
+    align-items: center; 
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    position:absolute;
+    bottom:0;
+    left: 0;
+    right: 0;
+    width: 100%;  
+    padding: 20px;
+ 
+}
+ .footer1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+ }
+.footer1 a{
+    color: rgb(120 120 120);
+    text-decoration: none;
+    font-size: 12px;
+}
+.footer2{
+    margin-top: 10px;
+}
+.footer2 a{
+    color: rgb(166, 165, 165);
+    text-decoration: none;
+    font-size:14px;
+    transition:text-decoration 0.15s;
+}
+.footer2 a:hover{
+    text-decoration:underline;
+}
+
+.world{
+    width:20px;
+    height: 20px;
+    color: white;
+    display: inline-block;
+    padding-top: 5px;
+    position: absolute;
+    bottom:10px;
+    left: 20px;
+
+}
+.button1{
+    background-color:rgb(33, 36, 27);
+    border:none;
+    padding: 20px;
+    width:120px; 
+    position:relative;
+    border:0.5px solid rgb(242, 242, 242); 
+    border-radius:40px;
+    margin-top:20px;
+    transition: transform 0.15 ease;
+    cursor: pointer;
+}
+.button1 p{
+    color: #aeaeae;
+    display: inline-block; 
+    position:absolute;
+    bottom:10px;
+    left: 46px;
+    font-weight: bold;
+
+}
+
+.button1:hover{
+    background-color:rgb(33, 36, 27);
+    transform: scaleX(1.07) scaleY(1.03);
+}
